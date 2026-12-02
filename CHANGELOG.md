@@ -5,6 +5,13 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.1](https://github.com/shigechika/eos-mcp/compare/v1.5.0...v1.5.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#104](https://github.com/shigechika/eos-mcp/issues/104)) ([cfc81ac](https://github.com/shigechika/eos-mcp/commit/cfc81ac294685414b2f0eefa79ad37ab71608b48))
+
 ## [1.5.0](https://github.com/shigechika/eos-mcp/compare/v1.4.0...v1.5.0) (2026-11-14)
 
 
